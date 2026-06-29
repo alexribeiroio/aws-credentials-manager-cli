@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+
+.awsctx/
+*.db
+*.sqlite
+*.sqlite3
+
+bin/
+dist/
+build/
+coverage.out
+
+.codex/
+.agents/
